@@ -1,0 +1,6 @@
+PySide6
+faster-whisper
+yt-dlp[default]
+deno
+imageio-ffmpeg
+pyinstaller
